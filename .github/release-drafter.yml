@@ -1,0 +1,29 @@
+name-template: 'v$RESOLVED_VERSION'
+tag-template: 'v$RESOLVED_VERSION'
+
+categories:
+  - title: 'Features'
+    labels: ['feat', 'feature']
+  - title: 'Bug Fixes'
+    labels: ['fix', 'bugfix']
+  - title: 'Configuration'
+    labels: ['config']
+  - title: 'Documentation'
+    labels: ['docs', 'documentation']
+  - title: 'Other'
+    labels: ['chore', 'refactor']
+
+change-template: '- $TITLE by @$AUTHOR in #$NUMBER'
+change-title-escapes: '\<*_&'
+
+version-resolver:
+  major:
+    labels: ['breaking', 'major']
+  minor:
+    labels: ['feat', 'feature', 'minor']
+  patch:
+    labels: ['fix', 'bugfix', 'config', 'docs', 'chore', 'refactor', 'patch']
+  default: patch
+
+exclude-labels:
+  - 'skip-changelog'

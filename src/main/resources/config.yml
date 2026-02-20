@@ -1,0 +1,28 @@
+# Credits to Statix for the code
+# Github: https://github.com/Statsly-org
+
+Blow: true # Should items not break if they blow?
+Fire: true # Should items not burn if they are on fire?
+Cactus: true # Should items not break if they are in a cactus?
+IncludeLava: true # When true, items also don't burn in lava
+
+Armour: # Set to true if that Armour should be protected from the above settings
+  Netherite: true
+  Diamond: true
+  Gold: true
+  Iron: true
+  Leather: true
+  Chainmail: true
+
+Tools: # Set to true if that Tool type should be protected from the above settings
+  Pickaxe: true
+  Shovel: true
+  Hoe: true
+  Sword: true
+  Axe: true
+
+cpvp: # Crystal PvP items - protect from explosion, fire, cactus, lava
+  EndCrystal: true
+  Obsidian: true
+  Glowstone: true
+  RespawnAnchor: true
