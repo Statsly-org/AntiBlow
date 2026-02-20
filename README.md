@@ -4,7 +4,8 @@ A free Paper plugin that protects armor, tools, and items from explosions, fire,
 
 ## Why This Plugin?
 
-I noticed that some developers sell similar plugins. Which is a total SCAM!. AntiBlow is **completely free** and **open source** an alternative for everyone who doesn't want to pay for premium plugins that aren't premium.
+I noticed that some developers sell similar plugins. Which is a total **SCAM**! AntiBlow is **completely free** and **open source** an alternative for everyone who doesn't want to pay for premium plugins that aren't premium.
+(Please stop paying for Developers that charge you for those things)
 
 ## Features
 
@@ -17,7 +18,7 @@ I noticed that some developers sell similar plugins. Which is a total SCAM!. Ant
 
 ## Installation
 
-1. Download the latest JAR or build it yourself with `./gradlew build`
+1. Download the latest JAR from the release or build it yourself with `./gradlew build`
 2. Place the file in your Paper server's `plugins/` folder
 3. Restart the server or use `/reload`
 4. The config will be created at `plugins/AntiBlow/config.yml`
