@@ -68,8 +68,7 @@ The JAR will be in `build/libs/`.
 
 ## Credits
 
-- **Author:** Statix
-- **Github:** [Statsly-org](https://github.com/Statsly-org)
+- **Author:** [St3ix](https://st3ix.net/)
 
 ## License
 
